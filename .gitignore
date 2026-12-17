@@ -1,0 +1,4 @@
+data/data_jobs.csv.gz
+data/*.db
+node_modules/
+.env
